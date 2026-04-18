@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.env
+.venv
+venv/
+*.egg-info/
+.pytest_cache/
+.DS_Store
+data/creditcard.csv
+models/*.pkl
+*.log
+.ipynb_checkpoints/
